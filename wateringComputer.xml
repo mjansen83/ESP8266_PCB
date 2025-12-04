@@ -1,0 +1,1580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="D">
+  <design>
+    <source>\\MJKPSCHIJF\Mark\Documents\Arduino\ESP8266\esp8266_pcb\wateringComputer\wateringComputer.sch</source>
+    <date>23/12/2020 10:34:57</date>
+    <tool>Eeschema (5.0.0)</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ESP Watering Computer</title>
+        <company>MJKp</company>
+        <rev>1</rev>
+        <date>2020-12-21</date>
+        <source>wateringComputer.sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J2">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-2-508-klemschroefblok-150-mm-aantal-polen-2-groen-1-stuks-743664</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB464A3</tstamp>
+    </comp>
+    <comp ref="U4">
+      <value>LM2596S-5</value>
+      <footprint>Package_TO_SOT_SMD:TO-263-5_TabPin3</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/lm2596.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.reichelt.nl/nl/nl/down-switching-regelaar-adj-4-5--40-v-5-0-v-3-a-tot-26-lm-2596-s-5-0-p187637.html?PROVID=2809&amp;gclid=CjwKCAiA8ov_BRAoEiwAOZogwRryfFdqwRl6qFLXS7vYEJE51cEuhUF4DVjrmBG8kPwFWaUncsMODxoCnDUQAvD_BwE</field>
+      </fields>
+      <libsource lib="Regulator_Switching" part="LM2596S-5" description="5V 3A Step-Down Voltage Regulator, TO-263"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB46752</tstamp>
+    </comp>
+    <comp ref="C4">
+      <value>100uF / 50V</value>
+      <footprint>Capacitor_SMD:CP_Elec_8x10</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/samwha-rc1h107m08010vr-elektrolytische-condensator-smd-100-f-50-v-20-x-h-8-mm-x-10-mm-1-stuks-421559</field>
+      </fields>
+      <libsource lib="Device" part="CP" description="Polarised capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB4684E</tstamp>
+    </comp>
+    <comp ref="L1">
+      <value>150uH</value>
+      <footprint>Inductor_SMD:L_12x12mm_H6mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/fastron-pis4720-151m-inductor-smd-150-h-230-m-1-a-1-stuks-436572</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB46A6B</tstamp>
+    </comp>
+    <comp ref="D2">
+      <value>SS24</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <datasheet>https://www.onsemi.com/pub/Collateral/SS24-D.PDF</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/diotec-skottky-barriere-gelijkrichter-diode-sk54-do-214aa-40-v-5-a-161027 (alt)</field>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB46DA6</tstamp>
+    </comp>
+    <comp ref="C2">
+      <value>100uF / 50V</value>
+      <footprint>Capacitor_SMD:CP_Elec_8x10</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/samwha-rc1h107m08010vr-elektrolytische-condensator-smd-100-f-50-v-20-x-h-8-mm-x-10-mm-1-stuks-421559</field>
+      </fields>
+      <libsource lib="Device" part="CP" description="Polarised capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB467EA</tstamp>
+    </comp>
+    <comp ref="D1">
+      <value>S1A</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/diotec-si-gelijkrichter-diode-s1a-do-214ac-50-v-1-a-556788</field>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB47D8E</tstamp>
+    </comp>
+    <comp ref="U5">
+      <value>AMS1117-3.3</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>http://www.advanced-monolithic.com/pdf/ds1117.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/stmicroelectronics-ld1117s33ctr-spanningsregelaar-lineair-sot-223-positief-vast-800-ma-1184700</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="AMS1117-3.3" description="1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB47FB0</tstamp>
+    </comp>
+    <comp ref="C5">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:CP_Elec_8x10</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/samwha-sc1c106m04005vr-elektrolytische-condensator-smd-10-%C2%B5f-16-v-20-o-x-h-4-mm-x-5-mm-1-stuk-s-421508</field>
+      </fields>
+      <libsource lib="Device" part="CP" description="Polarised capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FB48021</tstamp>
+    </comp>
+    <comp ref="U3">
+      <value>ULN2803A</value>
+      <footprint>Package_DIP:DIP-18_W7.62mm_LongPads</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/uln2803a.pdf</datasheet>
+      <fields>
+        <field name="Order">https://www.kiwi-electronics.nl/ics-transistoren/ULN2803A-Darlington-Array</field>
+        <field name="Vendor">https://www.conrad.nl/p/stmicroelectronics-transistor-bjt-arrays-uln2803a-dip-18-aantal-kanalen-8-npn-darlington-171824</field>
+      </fields>
+      <libsource lib="Transistor_Array" part="ULN2803A" description="Darlington Transistor Arrays, SOIC18/DIP18"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC93C15</tstamp>
+    </comp>
+    <comp ref="U2">
+      <value>ESP-12E</value>
+      <footprint>RF_Module:ESP-12E</footprint>
+      <datasheet>http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/joy-it-esp8266-12f-module-voor-soldeermontage-printplaat-voor-ontwikkelaars-1-stuk-s-1707668</field>
+      </fields>
+      <libsource lib="RF_Module" part="ESP-12E" description="802.11 b/g/n Wi-Fi Module"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC93C89</tstamp>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-10-k%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-428124</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC9FA53</tstamp>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-10-k%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-428124</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC9FB5B</tstamp>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-10-k%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-428124</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC9FBAB</tstamp>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm_H5mm_2pin</footprint>
+      <fields>
+        <field name="Label">Reset</field>
+        <field name="Vendor">Stock??</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC9FC9A</tstamp>
+    </comp>
+    <comp ref="SW2">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm_H5mm_2pin</footprint>
+      <fields>
+        <field name="Label">Flash</field>
+        <field name="Vendor">Stock??</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FC9FF2C</tstamp>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">-</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FCC844A</tstamp>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x04_Male</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Label">GPIO</field>
+        <field name="Vendor">Stock</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Male" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FCCAF1D</tstamp>
+    </comp>
+    <comp ref="U1">
+      <value>PCF8574A</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <datasheet>http://www.nxp.com/documents/data_sheet/PCF8574_PCF8574A.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/nxp-semiconductors-pcf8574t-3-512-interface-ic-i-o-uitbreidingen-por-i%C2%B2c-100-khz-so-16-1114197</field>
+      </fields>
+      <libsource lib="Interface_Expansion" part="PCF8574A" description="8 Bit Port/Expander to I2C Bus, DIP/SOIC-16"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FDF1B3C</tstamp>
+    </comp>
+    <comp ref="J4">
+      <value>Screw_Terminal_01x05</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-5-5.08_1x05_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-5-508-klemschroefblok-150-mm-aantal-polen-5-groen-1-stuks-743705</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x05" description="Generic screw terminal, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE97B84</tstamp>
+    </comp>
+    <comp ref="J5">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-2-508-klemschroefblok-150-mm-aantal-polen-2-groen-1-stuks-743664</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FEDB23D</tstamp>
+    </comp>
+    <comp ref="J6">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-2-508-klemschroefblok-150-mm-aantal-polen-2-groen-1-stuks-743664</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FEF1F93</tstamp>
+    </comp>
+    <comp ref="J7">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-2-508-klemschroefblok-150-mm-aantal-polen-2-groen-1-stuks-743664</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FEFA409</tstamp>
+    </comp>
+    <comp ref="J8">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/phoenix-contact-mkdsn-15-2-508-klemschroefblok-150-mm-aantal-polen-2-groen-1-stuks-743664</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF03435</tstamp>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/wurth-elektronik-wcap-csgp-885012207098-keramische-condensator-0805-100000-pf-50-v-10-l-x-b-x-h-08-x-2-x-125-mm-1-1279089</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF0D33A</tstamp>
+    </comp>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/wurth-elektronik-wcap-csgp-885012207098-keramische-condensator-0805-100000-pf-50-v-10-l-x-b-x-h-08-x-2-x-125-mm-1-1279089</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF2A972</tstamp>
+    </comp>
+    <comp ref="JP1">
+      <value>SolderJumper_3_Open</value>
+      <footprint>Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm_NumberLabels</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">-</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_3_Open" description="Solder Jumper, 3-pole, open"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF91451</tstamp>
+    </comp>
+    <comp ref="JP3">
+      <value>SolderJumper_3_Open</value>
+      <footprint>Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm_NumberLabels</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">-</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_3_Open" description="Solder Jumper, 3-pole, open"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF90E7B</tstamp>
+    </comp>
+    <comp ref="JP2">
+      <value>SolderJumper_3_Open</value>
+      <footprint>Jumper:SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm_NumberLabels</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">-</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_3_Open" description="Solder Jumper, 3-pole, open"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF90D67</tstamp>
+    </comp>
+    <comp ref="R4">
+      <value>3k3</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-3.3-k%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-428000</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>60053A1A</tstamp>
+    </comp>
+    <comp ref="R5">
+      <value>3k3</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-3.3-k%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-428000</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>60053B28</tstamp>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x06_Male</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Label">UART</field>
+        <field name="Vendor">Stock</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x06_Male" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>60091098</tstamp>
+    </comp>
+    <comp ref="U6">
+      <value>YAAJ_DCDC_StepDown_LM2596</value>
+      <footprint>Module:YAAJ_DCDC_StepDown_LM2596</footprint>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/makerfactory-spanningsregelaar-mf-6402402-1-stuk-s-2134134</field>
+      </fields>
+      <libsource lib="yaaj_dcdc_stepdown_lm2596" part="YAAJ_DCDC_StepDown_LM2596" description="module : adjustable step down module 3.2V-40V to 1.25V-35V 3A"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FDF4FAE</tstamp>
+    </comp>
+    <comp ref="JP4">
+      <value>SolderJumper_2_Bridged</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">-</field>
+      </fields>
+      <libsource lib="Jumper" part="SolderJumper_2_Bridged" description="Solder Jumper, 2-pole, closed/bridged"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FDF4FB3</tstamp>
+    </comp>
+    <comp ref="D3">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FEE43EE</tstamp>
+    </comp>
+    <comp ref="R6">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FEE515F</tstamp>
+    </comp>
+    <comp ref="D4">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF23B18</tstamp>
+    </comp>
+    <comp ref="R7">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF23B20</tstamp>
+    </comp>
+    <comp ref="D5">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF2E724</tstamp>
+    </comp>
+    <comp ref="R8">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF2E72C</tstamp>
+    </comp>
+    <comp ref="D6">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF39751</tstamp>
+    </comp>
+    <comp ref="R9">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF39759</tstamp>
+    </comp>
+    <comp ref="D7">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF44C83</tstamp>
+    </comp>
+    <comp ref="R10">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF44C8B</tstamp>
+    </comp>
+    <comp ref="D8">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF50421</tstamp>
+    </comp>
+    <comp ref="R11">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF50429</tstamp>
+    </comp>
+    <comp ref="D9">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF5C022</tstamp>
+    </comp>
+    <comp ref="R12">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF5C02A</tstamp>
+    </comp>
+    <comp ref="D10">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/osram-lh-r974-smd-led-0805-hyper-rood-20-mcd-160-%C2%B0-20-ma-1.8-v-tape-cut-153695</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="LED generic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF67EA5</tstamp>
+    </comp>
+    <comp ref="R13">
+      <value>270</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/vishay-dcu-0805-thick-film-weerstand-270-%CF%89-smd-0805-0.125-w-1-100-ppm-1-stuk-s-tape-cut-427748</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF67EAD</tstamp>
+    </comp>
+    <comp ref="K1">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE0450D</tstamp>
+    </comp>
+    <comp ref="K2">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE050F6</tstamp>
+    </comp>
+    <comp ref="K3">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE0532E</tstamp>
+    </comp>
+    <comp ref="K4">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE053B4</tstamp>
+    </comp>
+    <comp ref="K8">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE0543C</tstamp>
+    </comp>
+    <comp ref="K7">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE054C6</tstamp>
+    </comp>
+    <comp ref="K6">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE05600</tstamp>
+    </comp>
+    <comp ref="K5">
+      <value>AFE_BJ-SS-105DMF_MJ</value>
+      <footprint>Relay_THT:Relay_AFE_BJ_SS_105DMF</footprint>
+      <datasheet>https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</datasheet>
+      <fields>
+        <field name="Vendor">https://www.conrad.nl/p/afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks-1405626</field>
+      </fields>
+      <libsource lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE05698</tstamp>
+    </comp>
+    <comp ref="J11">
+      <value>Conn_01x04</value>
+      <footprint>Connector_Wago:Wago_734-134_1x04_P3.50mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Label">I2C</field>
+        <field name="Vendor">I2C</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FE5F8CE</tstamp>
+    </comp>
+    <comp ref="J10">
+      <value>Conn_02x05_Odd_Even</value>
+      <footprint>Connector_Multicomp:Multicomp_MC9A12-1034_2x05_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Label">SPI</field>
+        <field name="Vendor">https://www.conrad.nl/p/bkl-electronic-10120554-male-connector-zonder-uitwerphendel-rastermaat-2.54-mm-totaal-aantal-polen-10-aantal-rijen-2-1-stuk-s-741648</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_02x05_Odd_Even" description="Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FF6D89A</tstamp>
+    </comp>
+    <comp ref="J9">
+      <value>Conn_01x02_Male</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Vendor">Stock</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5FFC1DA1</tstamp>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_01x02_Male">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Male</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x04_Male">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04_Male</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x06_Male">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06_Male</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Screw_Terminal_01x02">
+      <description>Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TerminalBlock*:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Screw_Terminal_01x02</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Screw_Terminal_01x05">
+      <description>Generic screw terminal, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TerminalBlock*:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Screw_Terminal_01x05</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x05_Odd_Even">
+      <description>Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x05_Odd_Even</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="CP">
+      <description>Polarised capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>LED generic</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Interface_Expansion" part="PCF8574">
+      <aliases>
+        <alias>PCF8574A</alias>
+      </aliases>
+      <description>8 Bit Port/Expander to I2C Bus, DIP/SOIC-16</description>
+      <docs>http://www.nxp.com/documents/data_sheet/PCF8574_PCF8574A.pdf</docs>
+      <footprints>
+        <fp>DIP*</fp>
+        <fp>PDIP*</fp>
+        <fp>SO*</fp>
+        <fp>SOIC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PCF8574</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A0" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="A2" type="input"/>
+        <pin num="4" name="P0" type="BiDi"/>
+        <pin num="5" name="P1" type="BiDi"/>
+        <pin num="6" name="P2" type="BiDi"/>
+        <pin num="7" name="P3" type="BiDi"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="P4" type="BiDi"/>
+        <pin num="10" name="P5" type="BiDi"/>
+        <pin num="11" name="P6" type="BiDi"/>
+        <pin num="12" name="P7" type="BiDi"/>
+        <pin num="13" name="~INT~" type="openCol"/>
+        <pin num="14" name="SCL" type="input"/>
+        <pin num="15" name="SDA" type="BiDi"/>
+        <pin num="16" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_2_Bridged">
+      <description>Solder Jumper, 2-pole, closed/bridged</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>SolderJumper*Bridged*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Bridged</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_3_Open">
+      <description>Solder Jumper, 3-pole, open</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>SolderJumper*Open*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_3_Open</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="C" type="input"/>
+        <pin num="3" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mark_Library" part="AFE_BJ-SS-105DMF_MJ">
+      <footprints>
+        <fp>BJ-SS-105DMF</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">AFE_BJ-SS-105DMF_MJ</field>
+        <field name="Footprint">Relay_THT:Relay_AFE_BJ_SS_105DMF</field>
+        <field name="Datasheet">https://asset.conrad.com/media10/add/160267/c1/-/en/001405626DS01/datablad-1405626-afe-bj-ss-105dmf-printrelais-5-vdc-10-a-1x-no-1-stuks.pdf</field>
+      </fields>
+      <pins>
+        <pin num="11" name="~" type="passive"/>
+        <pin num="14" name="~" type="passive"/>
+        <pin num="A1" name="~" type="passive"/>
+        <pin num="A2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RF_Module" part="ESP-12E">
+      <aliases>
+        <alias>ESP-12F</alias>
+      </aliases>
+      <description>802.11 b/g/n Wi-Fi Module</description>
+      <docs>http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf</docs>
+      <footprints>
+        <fp>ESP?12*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP-12E</field>
+        <field name="Footprint">RF_Module:ESP-12E</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~RST" type="input"/>
+        <pin num="2" name="ADC" type="input"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="GPIO16" type="BiDi"/>
+        <pin num="5" name="GPIO14" type="BiDi"/>
+        <pin num="6" name="GPIO12" type="BiDi"/>
+        <pin num="7" name="GPIO13" type="BiDi"/>
+        <pin num="8" name="VCC" type="power_in"/>
+        <pin num="9" name="CS0" type="input"/>
+        <pin num="10" name="MISO" type="BiDi"/>
+        <pin num="11" name="GPIO9" type="BiDi"/>
+        <pin num="12" name="GPIO10" type="BiDi"/>
+        <pin num="13" name="MOSI" type="BiDi"/>
+        <pin num="14" name="SCLK" type="BiDi"/>
+        <pin num="15" name="GND" type="power_in"/>
+        <pin num="16" name="GPIO15" type="BiDi"/>
+        <pin num="17" name="GPIO2" type="BiDi"/>
+        <pin num="18" name="GPIO0" type="BiDi"/>
+        <pin num="19" name="GPIO4" type="BiDi"/>
+        <pin num="20" name="GPIO5" type="BiDi"/>
+        <pin num="21" name="GPIO3/RXD" type="BiDi"/>
+        <pin num="22" name="GPIO1/TXD" type="BiDi"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="AP1117-15">
+      <aliases>
+        <alias>AP1117-18</alias>
+        <alias>AP1117-25</alias>
+        <alias>AP1117-33</alias>
+        <alias>AP1117-50</alias>
+        <alias>LD1117S33TR_SOT223</alias>
+        <alias>LD1117S12TR_SOT223</alias>
+        <alias>LD1117S18TR_SOT223</alias>
+        <alias>LD1117S25TR_SOT223</alias>
+        <alias>LD1117S50TR_SOT223</alias>
+        <alias>NCP1117-12_SOT223</alias>
+        <alias>NCP1117-1.5_SOT223</alias>
+        <alias>NCP1117-1.8_SOT223</alias>
+        <alias>NCP1117-2.0_SOT223</alias>
+        <alias>NCP1117-2.5_SOT223</alias>
+        <alias>NCP1117-2.85_SOT223</alias>
+        <alias>NCP1117-3.3_SOT223</alias>
+        <alias>NCP1117-5.0_SOT223</alias>
+        <alias>AMS1117-1.5</alias>
+        <alias>AMS1117-1.8</alias>
+        <alias>AMS1117-2.5</alias>
+        <alias>AMS1117-2.85</alias>
+        <alias>AMS1117-3.3</alias>
+        <alias>AMS1117-5.0</alias>
+      </aliases>
+      <description>1A Low Dropout regulator, positive, 1.5V fixed output, SOT-223</description>
+      <docs>http://www.diodes.com/datasheets/AP1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*TabPin2*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP1117-15</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Switching" part="LM2596S-12">
+      <aliases>
+        <alias>LM2596S-5</alias>
+        <alias>LM2596S-3.3</alias>
+        <alias>LM2596S-ADJ</alias>
+      </aliases>
+      <description>12V 3A Step-Down Voltage Regulator, TO-263</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm2596.pdf</docs>
+      <footprints>
+        <fp>TO?263*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM2596S-12</field>
+        <field name="Footprint">Package_TO_SOT_SMD:TO-263-5_TabPin3</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="OUT" type="output"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="~ON~/OFF" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_Array" part="ULN2803A">
+      <aliases>
+        <alias>ULN2802A</alias>
+        <alias>ULN2801A</alias>
+        <alias>ULN2804A</alias>
+        <alias>ULN2805A</alias>
+      </aliases>
+      <description>Darlington Transistor Arrays, SOIC18/DIP18</description>
+      <docs>http://www.ti.com/lit/ds/symlink/uln2803a.pdf</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>SOIC*7.5x11.6mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ULN2803A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I1" type="input"/>
+        <pin num="2" name="I2" type="input"/>
+        <pin num="3" name="I3" type="input"/>
+        <pin num="4" name="I4" type="input"/>
+        <pin num="5" name="I5" type="input"/>
+        <pin num="6" name="I6" type="input"/>
+        <pin num="7" name="I7" type="input"/>
+        <pin num="8" name="I8" type="input"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="COM" type="passive"/>
+        <pin num="11" name="O8" type="openCol"/>
+        <pin num="12" name="O7" type="openCol"/>
+        <pin num="13" name="O6" type="openCol"/>
+        <pin num="14" name="O5" type="openCol"/>
+        <pin num="15" name="O4" type="openCol"/>
+        <pin num="16" name="O3" type="openCol"/>
+        <pin num="17" name="O2" type="openCol"/>
+        <pin num="18" name="O1" type="openCol"/>
+      </pins>
+    </libpart>
+    <libpart lib="yaaj_dcdc_stepdown_lm2596" part="YAAJ_DCDC_StepDown_LM2596">
+      <description>module : adjustable step down module 3.2V-40V to 1.25V-35V 3A</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">YAAJ_DCDC_StepDown_LM2596</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Vin" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Vout" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Connector.lib</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Connector_Generic.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Device.lib</uri>
+    </library>
+    <library logical="Interface_Expansion">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Interface_Expansion.lib</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Jumper.lib</uri>
+    </library>
+    <library logical="Mark_Library">
+      <uri>//MJKPSCHIJF/Mark/Documents/Arduino/ESP8266/esp8266_pcb/Mark_Library.lib</uri>
+    </library>
+    <library logical="RF_Module">
+      <uri>C:\Program Files\KiCad\share\kicad\library/RF_Module.lib</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Regulator_Linear.lib</uri>
+    </library>
+    <library logical="Regulator_Switching">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Regulator_Switching.lib</uri>
+    </library>
+    <library logical="Switch">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Switch.lib</uri>
+    </library>
+    <library logical="Transistor_Array">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Transistor_Array.lib</uri>
+    </library>
+    <library logical="yaaj_dcdc_stepdown_lm2596">
+      <uri>C:/temp/kicad/yaaj_dcdc_stepdown_lm2596.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+5V">
+      <node ref="K1" pin="A1"/>
+      <node ref="D3" pin="2"/>
+      <node ref="K2" pin="A1"/>
+      <node ref="K3" pin="A1"/>
+      <node ref="D8" pin="2"/>
+      <node ref="L1" pin="2"/>
+      <node ref="D7" pin="2"/>
+      <node ref="D6" pin="2"/>
+      <node ref="U4" pin="4"/>
+      <node ref="K5" pin="A1"/>
+      <node ref="D9" pin="2"/>
+      <node ref="D10" pin="2"/>
+      <node ref="U6" pin="4"/>
+      <node ref="K4" pin="A1"/>
+      <node ref="K8" pin="A1"/>
+      <node ref="D4" pin="2"/>
+      <node ref="K7" pin="A1"/>
+      <node ref="K6" pin="A1"/>
+      <node ref="U5" pin="3"/>
+      <node ref="D5" pin="2"/>
+      <node ref="U3" pin="10"/>
+      <node ref="C4" pin="1"/>
+    </net>
+    <net code="2" name="-24V">
+      <node ref="J2" pin="1"/>
+      <node ref="C2" pin="2"/>
+      <node ref="J4" pin="1"/>
+      <node ref="JP4" pin="1"/>
+      <node ref="U6" pin="2"/>
+    </net>
+    <net code="3" name="GND">
+      <node ref="C5" pin="2"/>
+      <node ref="J10" pin="10"/>
+      <node ref="J10" pin="2"/>
+      <node ref="J10" pin="4"/>
+      <node ref="J10" pin="6"/>
+      <node ref="J10" pin="8"/>
+      <node ref="U5" pin="1"/>
+      <node ref="J11" pin="2"/>
+      <node ref="SW1" pin="1"/>
+      <node ref="SW2" pin="2"/>
+      <node ref="U3" pin="9"/>
+      <node ref="U2" pin="16"/>
+      <node ref="U2" pin="15"/>
+      <node ref="C4" pin="2"/>
+      <node ref="U4" pin="5"/>
+      <node ref="U4" pin="3"/>
+      <node ref="D2" pin="2"/>
+      <node ref="C1" pin="2"/>
+      <node ref="JP2" pin="1"/>
+      <node ref="U1" pin="8"/>
+      <node ref="U6" pin="3"/>
+      <node ref="JP3" pin="1"/>
+      <node ref="JP1" pin="1"/>
+      <node ref="JP4" pin="2"/>
+      <node ref="C3" pin="2"/>
+      <node ref="J1" pin="1"/>
+    </net>
+    <net code="4" name="24Vdc">
+      <node ref="D1" pin="1"/>
+      <node ref="C2" pin="1"/>
+      <node ref="U6" pin="1"/>
+      <node ref="U4" pin="1"/>
+    </net>
+    <net code="5" name="RL4">
+      <node ref="R9" pin="2"/>
+      <node ref="K4" pin="A2"/>
+      <node ref="U3" pin="15"/>
+    </net>
+    <net code="6" name="Net-(J1-Pad2)">
+      <node ref="J1" pin="2"/>
+    </net>
+    <net code="7" name="Net-(J1-Pad3)">
+      <node ref="J1" pin="3"/>
+    </net>
+    <net code="8" name="TxD">
+      <node ref="J1" pin="5"/>
+      <node ref="U2" pin="22"/>
+    </net>
+    <net code="9" name="Net-(J1-Pad6)">
+      <node ref="J1" pin="6"/>
+    </net>
+    <net code="10" name="RL1">
+      <node ref="R6" pin="2"/>
+      <node ref="K1" pin="A2"/>
+      <node ref="U3" pin="18"/>
+    </net>
+    <net code="11" name="RxD">
+      <node ref="U2" pin="21"/>
+      <node ref="J1" pin="4"/>
+    </net>
+    <net code="12" name="Net-(U1-Pad13)">
+      <node ref="U1" pin="13"/>
+    </net>
+    <net code="13" name="Net-(D6-Pad1)">
+      <node ref="R9" pin="1"/>
+      <node ref="D6" pin="1"/>
+    </net>
+    <net code="14" name="Net-(D5-Pad1)">
+      <node ref="D5" pin="1"/>
+      <node ref="R8" pin="1"/>
+    </net>
+    <net code="15" name="Net-(D4-Pad1)">
+      <node ref="D4" pin="1"/>
+      <node ref="R7" pin="1"/>
+    </net>
+    <net code="16" name="Net-(D7-Pad1)">
+      <node ref="D7" pin="1"/>
+      <node ref="R10" pin="1"/>
+    </net>
+    <net code="17" name="RL2">
+      <node ref="U3" pin="17"/>
+      <node ref="R7" pin="2"/>
+      <node ref="K2" pin="A2"/>
+    </net>
+    <net code="18" name="RL3">
+      <node ref="K3" pin="A2"/>
+      <node ref="R8" pin="2"/>
+      <node ref="U3" pin="16"/>
+    </net>
+    <net code="19" name="RL5">
+      <node ref="K5" pin="A2"/>
+      <node ref="U3" pin="14"/>
+      <node ref="R10" pin="2"/>
+    </net>
+    <net code="20" name="RL6">
+      <node ref="K6" pin="A2"/>
+      <node ref="U3" pin="13"/>
+      <node ref="R11" pin="2"/>
+    </net>
+    <net code="21" name="RL7">
+      <node ref="R12" pin="2"/>
+      <node ref="U3" pin="12"/>
+      <node ref="K7" pin="A2"/>
+    </net>
+    <net code="22" name="Net-(D3-Pad1)">
+      <node ref="D3" pin="1"/>
+      <node ref="R6" pin="1"/>
+    </net>
+    <net code="23" name="Net-(JP3-Pad2)">
+      <node ref="JP3" pin="2"/>
+      <node ref="U1" pin="1"/>
+    </net>
+    <net code="24" name="Net-(J8-Pad2)">
+      <node ref="K8" pin="11"/>
+      <node ref="J8" pin="2"/>
+    </net>
+    <net code="25" name="Net-(J8-Pad1)">
+      <node ref="K8" pin="14"/>
+      <node ref="J8" pin="1"/>
+    </net>
+    <net code="26" name="Net-(R3-Pad2)">
+      <node ref="R3" pin="2"/>
+      <node ref="U2" pin="17"/>
+    </net>
+    <net code="27" name="Net-(JP2-Pad2)">
+      <node ref="JP2" pin="2"/>
+      <node ref="U1" pin="2"/>
+    </net>
+    <net code="28" name="Net-(D8-Pad1)">
+      <node ref="D8" pin="1"/>
+      <node ref="R11" pin="1"/>
+    </net>
+    <net code="29" name="Net-(JP1-Pad2)">
+      <node ref="JP1" pin="2"/>
+      <node ref="U1" pin="3"/>
+    </net>
+    <net code="30" name="MOSI">
+      <node ref="U2" pin="13"/>
+      <node ref="J10" pin="5"/>
+    </net>
+    <net code="31" name="SCLK">
+      <node ref="U2" pin="14"/>
+      <node ref="J10" pin="9"/>
+    </net>
+    <net code="32" name="MISO">
+      <node ref="U2" pin="10"/>
+      <node ref="J10" pin="7"/>
+    </net>
+    <net code="33" name="CS">
+      <node ref="J10" pin="3"/>
+      <node ref="U2" pin="9"/>
+    </net>
+    <net code="34" name="SDA">
+      <node ref="J11" pin="4"/>
+      <node ref="U2" pin="19"/>
+      <node ref="R4" pin="2"/>
+      <node ref="U1" pin="15"/>
+    </net>
+    <net code="35" name="+3V3">
+      <node ref="J11" pin="3"/>
+      <node ref="U1" pin="16"/>
+      <node ref="C3" pin="1"/>
+      <node ref="JP2" pin="3"/>
+      <node ref="C5" pin="1"/>
+      <node ref="R4" pin="1"/>
+      <node ref="U5" pin="2"/>
+      <node ref="U2" pin="8"/>
+      <node ref="R5" pin="1"/>
+      <node ref="R3" pin="1"/>
+      <node ref="R2" pin="1"/>
+      <node ref="R1" pin="1"/>
+      <node ref="JP3" pin="3"/>
+      <node ref="JP1" pin="3"/>
+      <node ref="C1" pin="1"/>
+      <node ref="U2" pin="3"/>
+    </net>
+    <net code="36" name="SCL">
+      <node ref="J11" pin="1"/>
+      <node ref="U2" pin="20"/>
+      <node ref="U1" pin="14"/>
+      <node ref="R5" pin="2"/>
+    </net>
+    <net code="37" name="GPIO10">
+      <node ref="U2" pin="12"/>
+      <node ref="J9" pin="2"/>
+    </net>
+    <net code="38" name="+24V">
+      <node ref="K1" pin="11"/>
+      <node ref="K2" pin="11"/>
+      <node ref="K3" pin="11"/>
+      <node ref="J2" pin="2"/>
+      <node ref="D1" pin="2"/>
+      <node ref="K4" pin="11"/>
+    </net>
+    <net code="39" name="GPIO9">
+      <node ref="U2" pin="11"/>
+      <node ref="J9" pin="1"/>
+    </net>
+    <net code="40" name="Net-(J10-Pad1)">
+      <node ref="J10" pin="1"/>
+    </net>
+    <net code="41" name="Net-(J5-Pad2)">
+      <node ref="K5" pin="11"/>
+      <node ref="J5" pin="2"/>
+    </net>
+    <net code="42" name="Net-(D9-Pad1)">
+      <node ref="R12" pin="1"/>
+      <node ref="D9" pin="1"/>
+    </net>
+    <net code="43" name="Net-(D10-Pad1)">
+      <node ref="D10" pin="1"/>
+      <node ref="R13" pin="1"/>
+    </net>
+    <net code="44" name="RL8">
+      <node ref="U3" pin="11"/>
+      <node ref="K8" pin="A2"/>
+      <node ref="R13" pin="2"/>
+    </net>
+    <net code="45" name="Net-(J6-Pad2)">
+      <node ref="K6" pin="11"/>
+      <node ref="J6" pin="2"/>
+    </net>
+    <net code="46" name="Net-(R2-Pad2)">
+      <node ref="SW2" pin="1"/>
+      <node ref="U2" pin="18"/>
+      <node ref="R2" pin="2"/>
+    </net>
+    <net code="47" name="Net-(J3-Pad2)">
+      <node ref="J3" pin="2"/>
+      <node ref="U2" pin="5"/>
+    </net>
+    <net code="48" name="Net-(U1-Pad10)">
+      <node ref="U3" pin="6"/>
+      <node ref="U1" pin="10"/>
+    </net>
+    <net code="49" name="Net-(U1-Pad5)">
+      <node ref="U1" pin="5"/>
+      <node ref="U3" pin="2"/>
+    </net>
+    <net code="50" name="Net-(U1-Pad6)">
+      <node ref="U1" pin="6"/>
+      <node ref="U3" pin="3"/>
+    </net>
+    <net code="51" name="Net-(U1-Pad7)">
+      <node ref="U1" pin="7"/>
+      <node ref="U3" pin="4"/>
+    </net>
+    <net code="52" name="Net-(U1-Pad9)">
+      <node ref="U1" pin="9"/>
+      <node ref="U3" pin="5"/>
+    </net>
+    <net code="53" name="Net-(U1-Pad11)">
+      <node ref="U3" pin="7"/>
+      <node ref="U1" pin="11"/>
+    </net>
+    <net code="54" name="Net-(R1-Pad2)">
+      <node ref="SW1" pin="2"/>
+      <node ref="U2" pin="1"/>
+      <node ref="R1" pin="2"/>
+    </net>
+    <net code="55" name="Net-(D2-Pad1)">
+      <node ref="D2" pin="1"/>
+      <node ref="L1" pin="1"/>
+      <node ref="U4" pin="2"/>
+    </net>
+    <net code="56" name="Net-(U1-Pad4)">
+      <node ref="U3" pin="1"/>
+      <node ref="U1" pin="4"/>
+    </net>
+    <net code="57" name="Net-(J4-Pad4)">
+      <node ref="J4" pin="4"/>
+      <node ref="K3" pin="14"/>
+    </net>
+    <net code="58" name="Net-(J4-Pad5)">
+      <node ref="J4" pin="5"/>
+      <node ref="K4" pin="14"/>
+    </net>
+    <net code="59" name="Net-(J4-Pad3)">
+      <node ref="J4" pin="3"/>
+      <node ref="K2" pin="14"/>
+    </net>
+    <net code="60" name="Net-(J4-Pad2)">
+      <node ref="J4" pin="2"/>
+      <node ref="K1" pin="14"/>
+    </net>
+    <net code="61" name="Net-(J6-Pad1)">
+      <node ref="J6" pin="1"/>
+      <node ref="K6" pin="14"/>
+    </net>
+    <net code="62" name="Net-(J7-Pad1)">
+      <node ref="J7" pin="1"/>
+      <node ref="K7" pin="14"/>
+    </net>
+    <net code="63" name="Net-(J7-Pad2)">
+      <node ref="J7" pin="2"/>
+      <node ref="K7" pin="11"/>
+    </net>
+    <net code="64" name="Net-(J5-Pad1)">
+      <node ref="K5" pin="14"/>
+      <node ref="J5" pin="1"/>
+    </net>
+    <net code="65" name="Net-(TP1-Pad1)">
+      <node ref="U2" pin="2"/>
+      <node ref="TP1" pin="1"/>
+    </net>
+    <net code="66" name="Net-(J3-Pad1)">
+      <node ref="J3" pin="1"/>
+      <node ref="U2" pin="4"/>
+    </net>
+    <net code="67" name="Net-(J3-Pad3)">
+      <node ref="U2" pin="6"/>
+      <node ref="J3" pin="3"/>
+    </net>
+    <net code="68" name="Net-(J3-Pad4)">
+      <node ref="U2" pin="7"/>
+      <node ref="J3" pin="4"/>
+    </net>
+    <net code="69" name="Net-(U1-Pad12)">
+      <node ref="U3" pin="8"/>
+      <node ref="U1" pin="12"/>
+    </net>
+  </nets>
+</export>
